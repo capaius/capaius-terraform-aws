@@ -1,7 +1,7 @@
 # Capaius AI Gateway (AWS Terraform Module)
 
 <p align="center">
-  <img src="https://capaius.com/logo-preview.png" alt="Capaius Logo" width="200"/>
+  <img src="https://avatars.githubusercontent.com/u/254653727" alt="Capaius Logo" width="200"/>
 </p>
 
 <p align="center">
